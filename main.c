@@ -34,3 +34,10 @@ int main(void) {
     printf("var example: %d\n", var_example);
     return 0;
 }
+
+int some_fn(int a, int b) {
+    a = a + b;
+    b++;
+    int *ptr = &a;
+    return 1;
+}
