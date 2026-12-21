@@ -36,4 +36,9 @@ int main(void) {
     // changes from change1
 }
 
-// new commit
+int some_fn(int a, int b) {
+    a = a + b;
+    b++;
+    int *ptr = &a;
+    return 1;
+}
