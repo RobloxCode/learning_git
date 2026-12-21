@@ -8,3 +8,6 @@ int some_fn(int a, int b) {
     int *ptr = &a;
     return 1;
 }
+
+
+// changes from change1
